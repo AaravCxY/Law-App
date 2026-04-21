@@ -1,4 +1,4 @@
-# ⚖️ Know Your Constitution
+# ⚖️ Law App
 
 > **Indian laws, rights & legal procedures — explained in plain language for every citizen.**
 > 
